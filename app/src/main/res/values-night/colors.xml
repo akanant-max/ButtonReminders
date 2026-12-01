@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode: deep teal night -->
+    <color name="bg_top">#0E1D21</color>
+    <color name="bg_bottom">#13272D</color>
+    <color name="hill_back">#173238</color>
+    <color name="hill_front">#1B3A40</color>
+    <color name="card">#1E3A40</color>
+    <color name="card_field">#162C31</color>
+    <color name="text_primary">#E4F2EF</color>
+    <color name="text_secondary">#9BB7B3</color>
+    <color name="accent">#6CC4B9</color>
+    <color name="accent_soft">#27555A</color>
+    <color name="on_accent">#0E1D21</color>
+    <color name="ripple">#336CC4B9</color>
+    <color name="danger">#EE9088</color>
+
+    <color name="icon_bg">#2F7F79</color>
+    <color name="icon_cream">#F4FBF8</color>
+</resources>
